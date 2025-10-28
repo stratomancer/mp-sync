@@ -1,0 +1,22 @@
+# virtualenv common dir names
+venv/
+ENV/
+.env/
+.venv/
+
+# Build artifacts:
+build/
+
+# Compiled bytecode:
+*.mpy
+
+# Temporary files / IDE-specific
+.vscode/
+.pio/
+.idea/
+
+# Exclude files used only locally
+local/
+
+# Ignore build sync manifests
+/.sync-manifest.json

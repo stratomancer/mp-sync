@@ -1,0 +1,8 @@
+click
+adafruit-ampy
+docopt
+mpremote
+pyserial
+paramiko
+watchdog
+mpy-cross
