@@ -18,7 +18,7 @@ successful sync.
 ## Requirements
 
 - Python 3.8+
-- `ampy` for interacting with the board filesystem
+- `adafruit-ampy` for interacting with the board filesystem
 - `click` for the CLI
 - `mpy-cross` available on your PATH for `.mpy` compilation
 - A serial device path for your board
