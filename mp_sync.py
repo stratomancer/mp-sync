@@ -12,7 +12,7 @@ The script includes functionality for:
 - Computing file checksums for validation.
 
 Dependencies:
-- ampy
+- adafruit-ampy
 - click
 - mpy-cross
 
